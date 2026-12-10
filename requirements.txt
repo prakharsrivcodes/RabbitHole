@@ -1,0 +1,12 @@
+google-genai
+python-dotenv
+langchain
+langchain-google-genai
+langgraph
+chromadb
+streamlit
+networkx
+requests
+trafilatura
+ddgs
+pytest
